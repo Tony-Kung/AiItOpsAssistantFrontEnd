@@ -1,42 +1,20 @@
-# AiItOpsAssistantFrontEnd
+#🛡️ AI IT Ops Center Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+專為 IT 運維人員設計的 AI 助理前端介面，基於 Vue 3 與 Tailwind CSS 開發。提供類通訊軟體的對話介面，並整合即時系統監控儀表板，採用現代化、深色沉浸式的 UI 設計，完美對接後端的 ASP.NET Core AI Agent 服務。
 
-## Recommended IDE Setup
+🛠️ Tech Stack
+Framework: Vue 3 (Composition API / `<script setup>`)
+Build Tool: Vite
+Styling: Tailwind CSS
+UI/UX Design: 仿 LINE 經典通訊介面
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Core Features
+1.即時系統監控儀表板：頂部整合資料庫連線、API 回應率與快取狀態燈。
+2.主動告警捷徑：模擬背景事件告警 Banner，提供「一鍵分析 Log」與「檢查資料庫狀態」快捷按鈕。
+3.LINE 風格互動聊天室：
+   支援流暢的對話滾動與載入中狀態。
 
-## Recommended Browser Setup
+   <img width="1890" height="870" alt="VUEFrontEnd" src="https://github.com/user-attachments/assets/a33ef1df-569b-47f9-897f-db96aaba090d" />
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-npm run build
-```
+   內建安全確認按鈕，當 AI 提出高風險維運建議（如重啟服務）時，必須經由管理者二次確認才能觸發。
+4.前後端分離架構：透過 CORS 與後端 ASP.NET Core API 進行 RESTful 數據互動。
